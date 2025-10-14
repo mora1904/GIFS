@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mora GIFs — Masonry</title>
   <style>
-   <style>
   :root{
     --bg:#fffaf5; --fg:#2e2e2e;
     --overlay:rgba(0,0,0,0.4);  /* мягкое затемнение */
@@ -43,6 +42,10 @@
     overflow:hidden;
     display:block;
     cursor:pointer;
+    background: transparent;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
   }
 
   .item img{
@@ -53,6 +56,10 @@
     background:transparent;
   }
 
+  .item:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  }
   .item:hover img{
     transform:scale(1.04);
   }
@@ -92,6 +99,15 @@
     color:#8a8a8a;
   }
   footer a{color:#8a8a8a;text-decoration:none;}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:visited, a:hover, a:active {
+  color: inherit;
+}
 </style>
 </head>
 
@@ -102,15 +118,16 @@
   </header>
 
   <main class="masonry">
-    <a class="item" href="#" target="_blank">
+
+  <a class="item" href="gifs/hello_autumn.gif" target="_blank">
     <img src="gifs/hello_autumn.gif" alt="hello_autumn" loading="lazy">
     <div class="overlay"><span>hello autumn</span></div>
   </a>
 
-    <figure class="item">
+   <a class="item" href="gifs/fall_vibes.gif" target="_blank">
       <img src="gifs/fall_vibes.gif" alt="fall_vibes" loading="lazy">
-      <figcaption class="cap">Fall Vibes</figcaption>
-    </figure>
+      <figcaption class="cap">fall vibes</figcaption>
+    </a>
 
     <figure class="item">
       <img src="gifs/cozy_season.gif" alt="cozy_season" loading="lazy">
