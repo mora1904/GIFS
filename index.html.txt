@@ -96,7 +96,7 @@
   </section>
 
   <footer>
-    © 2025 Mora — <a href="https://giphy.com/mora1904" target="_blank">GIPHY profile</a>
+    © 2025 Mora — <a href="https://giphy.com/channel/mora1904" target="_blank">GIPHY profile</a>
   </footer>
 </body>
 </html>
