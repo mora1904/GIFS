@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mora GIFs — Cozy Animated Stickers</title>
+
+  <style>
+    body {
+      background: #fffaf5;
+      color: #2e2e2e;
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      text-align: center;
+      margin-top: 40px;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #555;
+      margin-top: 8px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 20px;
+      width: 90%;
+      max-width: 900px;
+      margin-bottom: 60px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      background: transparent;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    footer {
+      margin-bottom: 40px;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    footer a {
+      color: #888;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Mora GIFs</h1>
+    <p>Hand-drawn animated stickers — cozy, dreamy, and a bit whimsical 🍂</p>
+  </header>
+
+  <section class="gallery">
+    <img src="gifs/hello_autumn.gif" alt="Hello Autumn">
+    <img src="gifs/fall_vibes.gif" alt="Fall Vibes">
+    <img src="gifs/cozy_season.gif" alt="Cozy Season">
+    <img src="gifs/rainy_days.gif" alt="Rainy Days">
+    <img src="gifs/sweater_weather.gif" alt="Sweater Weather">
+    <img src="gifs/pumpkin_spice.gif" alt="Pumpkin Spice">
+    <img src="gifs/falling_leaves.gif" alt="Falling Leaves">
+    <img src="gifs/red_candle.gif" alt="Candle Red">
+    <img src="gifs/green_candle.gif" alt="Candle Green">
+    <img src="gifs/white_candle.gif" alt="Candle White">
+    <img src="gifs/yellow_candle.gif" alt="Candle Yellow">
+  </section>
+
+  <footer>
+    © 2025 Mora — <a href="https://giphy.com/mora1904" target="_blank">GIPHY profile</a>
+  </footer>
+</body>
+</html>
