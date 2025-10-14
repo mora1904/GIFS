@@ -3,100 +3,118 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mora GIFs — Cozy Animated Stickers</title>
-
+  <title>Mora GIFs — Masonry</title>
   <style>
-    body {
-      background: #fffaf5;
-      color: #2e2e2e;
-      font-family: "Poppins", "Segoe UI", sans-serif;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
+    :root{
+      --bg:#fffaf5; --fg:#2e2e2e; --card:#ffffff;
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    header{padding:24px 16px;text-align:center}
+    header h1{margin:0 0 6px;font-size:28px;font-weight:600}
+    header p{margin:0;color:#666}
+
+    /* Masonry через columns */
+    .masonry{
+      column-gap:16px;
+      padding:16px;
+      max-width:1100px;
+      margin:0 auto 48px;
+      /* кол-во колонок на разных ширинах */
+      column-count:1;
+    }
+    @media (min-width:560px){ .masonry{ column-count:2; } }
+    @media (min-width:900px){ .masonry{ column-count:3; } }
+
+    .item{
+      break-inside: avoid;           /* не разрывать карточку */
+      margin:0 0 16px;
+      background:var(--card);
+      border-radius:12px;
+      box-shadow:0 4px 12px rgba(0,0,0,.06);
+      overflow:hidden;
+    }
+    .item img{
+      display:block;
+      width:100%;
+      height:auto;
+      background:transparent;
+    }
+    .cap{
+      padding:10px 12px;
+      font-size:14px;
+      color:#666;
     }
 
-    header {
-      text-align: center;
-      margin-top: 40px;
-      margin-bottom: 30px;
-    }
-
-    header h1 {
-      font-size: 2.2rem;
-      font-weight: 600;
-      letter-spacing: 1px;
-      margin: 0;
-    }
-
-    header p {
-      font-size: 1rem;
-      color: #555;
-      margin-top: 8px;
-    }
-
-    .gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-      gap: 20px;
-      width: 90%;
-      max-width: 900px;
-      margin-bottom: 60px;
-    }
-
-    .gallery img {
-      width: 100%;
-      height: auto;
-      border-radius: 12px;
-      background: transparent;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .gallery img:hover {
-      transform: scale(1.05);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    }
-
-    footer {
-      margin-bottom: 40px;
-      font-size: 0.9rem;
-      color: #888;
-    }
-
-    footer a {
-      color: #888;
-      text-decoration: none;
-    }
-
-    footer a:hover {
-      text-decoration: underline;
-    }
+    footer{padding:16px; text-align:center; color:#8a8a8a}
+    footer a{color:#8a8a8a; text-decoration:none}
   </style>
 </head>
-
 <body>
   <header>
-    <h1>Mora GIFs</h1>
-    <p>Hand-drawn animated stickers — cozy, dreamy, and a bit whimsical 🍂</p>
+    <h1>Mora GIFs — hand-drawn stickers</h1>
+    <p>Cozy • minimal • autumn vibes</p>
   </header>
 
-  <section class="gallery">
-    <img src="gifs/hello_autumn.gif" alt="Hello Autumn">
-    <img src="gifs/fall_vibes.gif" alt="Fall Vibes">
-    <img src="gifs/cozy_season.gif" alt="Cozy Season">
-    <img src="gifs/rainy_days.gif" alt="Rainy Days">
-    <img src="gifs/sweater_weather.gif" alt="Sweater Weather">
-    <img src="gifs/pumpkin_spice.gif" alt="Pumpkin Spice">
-    <img src="gifs/falling_leaves.gif" alt="Falling Leaves">
-    <img src="gifs/red_candle.gif" alt="Candle Red">
-    <img src="gifs/green_candle.gif" alt="Candle Green">
-    <img src="gifs/white_candle.gif" alt="Candle White">
-    <img src="gifs/yellow_candle.gif" alt="Candle Yellow">
-  </section>
+  <main class="masonry">
+    <!-- просто добавляй новые .item с <img> — они сами встанут каскадом -->
+    <figure class="item">
+      <img src="gifs/hello_autumn.gif" alt="Hello Autumn" loading="lazy">
+      <figcaption class="cap">Hello Autumn</figcaption>
+    </figure>
+
+    <figure class="item">
+      <img src="gifs/fall_vibes.gif" alt="Fall Vibes" loading="lazy">
+      <figcaption class="cap">Fall Vibes</figcaption>
+    </figure>
+
+    <figure class="item">
+      <img src="gifs/cozy_season.gif" alt="Cozy Season" loading="lazy">
+      <figcaption class="cap">Cozy Season</figcaption>
+    </figure>
+
+    <figure class="item">
+      <img src="gifs/rainy_days.gif" alt="Rainy Days" loading="lazy">
+      <figcaption class="cap">Rainy Days</figcaption>
+    </figure>
+
+    <figure class="item">
+      <img src="gifs/sweater_weather.gif" alt="Sweater Weather" loading="lazy">
+      <figcaption class="cap">Sweater Weather</figcaption>
+    </figure>
+
+    <figure class="item">
+      <img src="gifs/pumpkin_spice.gif" alt="Pumpkin Spice" loading="lazy">
+      <figcaption class="cap">Pumpkin Spice</figcaption>
+    </figure>
+
+    <figure class="item">
+      <img src="gifs/falling_leaves.gif" alt="Falling Leaves" loading="lazy">
+      <figcaption class="cap">Falling Leaves</figcaption>
+    </figure>
+
+    <figure class="item">
+      <img src="gifs/candle_red.gif" alt="Red Candle" loading="lazy">
+      <figcaption class="cap">Red Candle</figcaption>
+    </figure>
+
+    <figure class="item">
+      <img src="gifs/candle_green.gif" alt="Green Candle" loading="lazy">
+      <figcaption class="cap">Green Candle</figcaption>
+    </figure>
+
+    <figure class="item">
+      <img src="gifs/candle_white.gif" alt="White Candle" loading="lazy">
+      <figcaption class="cap">White Candle</figcaption>
+    </figure>
+
+    <figure class="item">
+      <img src="gifs/candle_yellow.gif" alt="Yellow Candle" loading="lazy">
+      <figcaption class="cap">Yellow Candle</figcaption>
+    </figure>
+  </main>
 
   <footer>
-    © 2025 Mora — <a href="https://giphy.com/channel/mora1904" target="_blank">GIPHY profile</a>
+    © 2025 Mora • <a href="https://giphy.com/channel/mora1904" target="_blank">GIPHY</a>
   </footer>
 </body>
 </html>
